@@ -1,0 +1,623 @@
+.match-strip,
+.peer-grid,
+.member-mini {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.match-strip {
+  gap: 0;
+  margin-bottom: 24px;
+  padding: 14px 0;
+  background: #f6f7f9;
+}
+.match-strip a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-weight: 550;
+  font-size: 16px;
+  min-height: 28px;
+}
+.match-strip a + a {
+  border-left: 1px solid var(--line);
+}
+.match-strip a svg:first-child {
+  color: var(--red);
+}
+.match-strip a svg:last-of-type {
+  color: var(--quiet);
+  width: 14px;
+}
+.flow-badge {
+  font-size: 12px;
+  line-height: 19px;
+  display: inline-block;
+  background: var(--red);
+  color: white;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 5px;
+  text-align: center;
+  flex-shrink: 0;
+  border-radius: 15px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+#desk-links .flow-badge {
+  margin-left: auto;
+}
+#desk-links a {
+  gap: 11px;
+}
+.peers-preview {
+  margin: 24px auto 42px;
+}
+.member-mini a,
+.peer-heading,
+.unit-identity {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.member-mini a {
+  border: 1px solid var(--line);
+  padding: 18px;
+}
+.member-mini a:hover,
+.peer-card:hover,
+.unit-card:hover {
+  border-color: #bec5d0;
+  box-shadow: 0 4px 15px #18355809;
+}
+.member-mini .av {
+  width: 64px;
+  height: 64px;
+}
+.peer-heading h3,
+.member-mini h3,
+.unit-heading h3,
+.mail-item h3 {
+  font-size: 18px;
+}
+.member-mini p,
+.peer-heading p,
+.unit-heading p {
+  font-size: 14px;
+  color: var(--quiet);
+}
+.member-mini small {
+  color: var(--sub);
+  font-size: 14px;
+  display: block;
+  margin-top: 4px;
+}
+.rolebar,
+.rolebar label,
+.directory-filter,
+#conditions,
+.mail-tools,
+.peer-actions,
+.flow-actions,
+.mail-header,
+.unit-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.rolebar,
+.peer-actions,
+.mail-header,
+.unit-heading {
+  justify-content: space-between;
+}
+.rolebar {
+  margin: -7px 0 20px;
+  font-size: 14px;
+  color: var(--sub);
+}
+.rolebar .text-link,
+.progress-link,
+.mail-item .text-link,
+.peer-actions .text-link,
+#conditions .text-link {
+  font-size: 14px;
+}
+.rolebar label {
+  flex-wrap: nowrap;
+  min-width: 0;
+  white-space: nowrap;
+  max-width: 100%;
+  gap: 8px;
+}
+.rolebar select,
+#conditions select,
+.mail-tools select,
+.mail-tools input {
+  border: 1px solid #d8dee7;
+  min-height: 36px;
+  padding: 4px 10px;
+  color: var(--ink);
+  border-radius: 3px;
+  background-color: white;
+  text-overflow: ellipsis;
+  max-width: 100%;
+  font-size: 14px;
+}
+.rolebar select {
+  border: none;
+  font-weight: 550;
+  padding: 4px;
+  cursor: pointer;
+  max-width: min(100%, 340px);
+}
+.directory-filter {
+  background: #f6f7fa;
+  padding: 16px;
+  gap: 16px;
+}
+.directory-filter .search {
+  height: 42px;
+  flex: 1;
+  min-width: 220px;
+}
+.directory-filter .search button {
+  padding: 0 17px;
+}
+#conditions select {
+  height: 42px;
+  min-width: 110px;
+}
+.directory-label {
+  margin: 24px 0 14px;
+  font-size: 16px;
+  font-weight: 550;
+}
+.peer-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.peer-card,
+.unit-card,
+.mail-item {
+  border: 1px solid var(--line);
+  padding: 21px 23px;
+  border-radius: 3px;
+  transition:
+    box-shadow 0.18s,
+    border-color 0.18s;
+}
+.peer-card {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.peer-heading .av {
+  width: 58px;
+  height: 58px;
+}
+.peer-heading h3 {
+  font-size: 20px;
+  margin-bottom: 1px;
+}
+.abilities {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.abilities span {
+  font-size: 13px;
+  background: #f2f5f9;
+  padding: 2px 9px;
+  color: #394c68;
+  border-radius: 2px;
+}
+.peer-card h4,
+.unit-card .entry h4 {
+  font-size: 16px;
+}
+.peer-intro p,
+.peer-need p,
+.mail-item > p {
+  font-size: 14px;
+  color: var(--sub);
+  line-height: 1.72;
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+}
+.peer-need {
+  border-top: 1px solid #e9edf1;
+  padding-top: 12px;
+  margin-top: auto;
+}
+.peer-need b {
+  color: var(--red2);
+  font-size: 14px;
+}
+.peer-actions .btn,
+.flow-actions .btn,
+.unit-heading .btn,
+.mail-empty > .btn {
+  min-height: 35px;
+  font-size: 14px;
+  padding: 5px 15px;
+  min-width: 0;
+}
+.peer-actions .text-link {
+  color: var(--sub);
+}
+.peer-actions .text-link:hover {
+  color: var(--red);
+}
+.unit-grid,
+.page-business #mail-list,
+.page-messages #mail-list {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.unit-identity img {
+  width: 76px;
+  max-height: 44px;
+  object-fit: contain;
+}
+.unit-heading {
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+.unit-more {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+.unit-more summary {
+  font-size: 14px;
+  display: list-item;
+  padding: 0;
+  background: none;
+  color: var(--red);
+}
+.unit-card .entry:last-child {
+  border: 0;
+  padding-bottom: 0;
+}
+.unit-card .entry-actions,
+.page-student #explorer .entry-actions {
+  gap: 16px;
+  max-width: 100%;
+  flex-wrap: wrap;
+}
+.unit-card .entry p {
+  white-space: pre-wrap;
+}
+.listhead [data-action='everyone'] {
+  font-size: 14px;
+  margin-left: 12px;
+  margin-right: auto;
+}
+.candidate .suggested-job {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 9px 0;
+  white-space: nowrap;
+}
+.candidate .suggested-job select {
+  color: var(--ink);
+  padding: 3px 7px;
+  flex: 1;
+  max-width: 300px;
+  border: 1px solid var(--line);
+  text-overflow: ellipsis;
+}
+.mail-item > p.read-time {
+  font-size: 13px;
+  color: var(--quiet);
+}
+
+.candidate-actions {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 9px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+.candidate .candidate-actions .btn {
+  margin: 0;
+  min-width: 126px;
+  padding: 4px 12px;
+  min-height: 36px;
+  font-size: 14px;
+}
+.candidate p.skills {
+  margin-bottom: 7px;
+  font-size: 13px;
+  color: var(--quiet);
+}
+.mail-tabs {
+  display: flex;
+  gap: 12px 25px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 20px;
+}
+.mail-tabs a {
+  font-size: 16px;
+  font-weight: 550;
+  position: relative;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  min-height: 43px;
+  scroll-margin-top: 330px;
+  border-bottom: 3px solid transparent;
+}
+.mail-tabs a.picked {
+  color: var(--red);
+  border-color: currentColor;
+}
+.mail-tools {
+  margin: 0 0 20px;
+}
+.mail-tools input {
+  flex: 1;
+}
+.mail-header {
+  font-size: 14px;
+  color: var(--sub);
+  margin-bottom: 9px;
+}
+.mail-header span {
+  overflow-wrap: anywhere;
+}
+.mail-header strong {
+  font-size: 14px;
+  color: var(--sub);
+  font-weight: 550;
+}
+.mail-header .needs-reply {
+  color: var(--red);
+}
+.mail-item > p {
+  white-space: pre-line;
+  font-size: 15px;
+}
+.mail-item > h3 {
+  overflow-wrap: anywhere;
+}
+.mail-item .flow-actions {
+  gap: 12px 20px;
+  margin-top: 18px;
+}
+.mail-item .flow-actions:empty {
+  display: none;
+}
+.flow-actions time,
+.other-side {
+  color: var(--quiet);
+  font-size: 13px;
+}
+.flow-actions .other-side {
+  margin-left: auto;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.mail-item > p.mail-note {
+  margin-top: 14px;
+  padding: 11px 14px;
+  border-left: 3px solid #bec7d9;
+  background: var(--pale);
+}
+.mail-item > a {
+  display: inline-block;
+  margin-top: 10px;
+}
+.mail-empty {
+  text-align: center;
+  margin: 45px auto;
+  color: var(--sub);
+}
+.mail-empty h3 {
+  margin-bottom: 21px;
+  font-size: 17px;
+  font-weight: 400;
+}
+.mail-empty .flow-actions {
+  justify-content: center;
+}
+.progress-link {
+  display: inline-block;
+  margin-top: 12px;
+}
+.peer-grid .empty,
+.peer-grid .load-peers {
+  grid-column: 1/-1;
+}
+.peer-grid .load-peers {
+  min-height: 42px;
+  font-size: 15px;
+}
+.sheet .peer-heading {
+  margin-top: 20px;
+}
+.sheet .muted {
+  font-size: 14px;
+}
+@media (max-width: 1160px) {
+  .member-mini {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .peer-card,
+  .mail-item,
+  .unit-card {
+    padding: 17px;
+  }
+  .match-strip a {
+    font-size: 15px;
+    gap: 6px;
+  }
+  .match-strip a svg:last-of-type {
+    display: none;
+  }
+}
+@media (max-width: 940px) {
+  #desk-links .flow-badge {
+    margin-left: 0;
+  }
+  .desk aside #desk-links a {
+    gap: 5px;
+  }
+}
+@media (max-width: 740px) {
+  .peer-grid,
+  .member-mini {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .match-strip a {
+    position: relative;
+    font-size: 14px;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .match-strip .flow-badge {
+    position: absolute;
+    top: -4px;
+    right: 12%;
+  }
+  .match-strip {
+    margin-bottom: 16px;
+  }
+  .directory-filter {
+    padding: 10px;
+    gap: 10px;
+  }
+  .directory-filter .search {
+    width: 100%;
+    min-width: 0;
+    flex-basis: 100%;
+    font-size: 14px;
+  }
+  #conditions {
+    width: 100%;
+    gap: 8px;
+  }
+  #conditions select {
+    height: 37px;
+    flex: 1;
+    min-width: 0;
+    padding: 4px 5px;
+  }
+  .rolebar {
+    margin: 0 0 16px;
+    gap: 5px 12px;
+  }
+  .rolebar select {
+    max-width: calc(100% - 66px);
+  }
+  .rolebar label {
+    width: 100%;
+  }
+  .peer-card,
+  .unit-card,
+  .mail-item {
+    padding: 15px;
+  }
+  .unit-heading h3,
+  .mail-item h3 {
+    font-size: 16px;
+  }
+  .unit-card .entry,
+  .page-student #explorer .entry {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 9px;
+  }
+  .unit-card .entry-actions,
+  .page-student #explorer .entry-actions {
+    gap: 8px 12px;
+  }
+  .unit-identity img {
+    width: 55px;
+  }
+  .mail-tabs {
+    gap: 0 18px;
+  }
+  .mail-tabs a {
+    font-size: 14px;
+    min-height: 38px;
+  }
+  .mail-tabs .flow-badge {
+    min-width: 16px;
+    height: 16px;
+    line-height: 16px;
+    padding: 0 4px;
+  }
+  .mail-tools input,
+  .mail-tools select {
+    font-size: 13px;
+    padding: 4px 6px;
+  }
+  .mail-item .flow-actions {
+    gap: 10px 14px;
+  }
+  .mail-item > p {
+    font-size: 14px;
+  }
+  .candidate-actions {
+    flex-direction: row-reverse;
+    grid-column: 1/-1;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    margin: 0;
+    gap: 10px;
+  }
+  .candidate .candidate-actions .btn {
+    font-size: 13px;
+    min-width: 0;
+    flex: 1;
+    padding: 4px 6px;
+  }
+  .member-mini .av {
+    width: 48px;
+    height: 48px;
+  }
+  .member-mini a {
+    padding: 13px;
+  }
+  .directory-label {
+    margin-top: 15px;
+    font-size: 15px;
+  }
+}
+@media (max-width: 500px) {
+  .listhead {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .listhead [data-action='everyone'] {
+    margin-left: 0;
+    font-size: 13px;
+  }
+  .listhead h3.major {
+    font-size: 15px;
+  }
+}
+@media (max-width: 400px) {
+  .match-strip a {
+    font-size: 12px;
+  }
+  .unit-identity {
+    gap: 9px;
+  }
+  .peer-actions .btn {
+    font-size: 13px;
+  }
+  .desk aside #desk-links a {
+    font-size: 13px;
+  }
+  .desk aside #desk-links .flow-badge {
+    display: none;
+  }
+}

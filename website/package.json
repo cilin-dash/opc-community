@@ -1,0 +1,15 @@
+{
+  "name": "beijing-opc-training-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "北京高校 OPC 社区组内教学版",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node build.cjs",
+    "start": "node serve.cjs",
+    "test": "node --test tests/teaching.test.cjs",
+    "export:workflow": "node scripts/export-workflow.cjs"
+  }
+}

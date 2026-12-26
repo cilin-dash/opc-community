@@ -1,0 +1,580 @@
+.sr,
+.skip:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip:focus {
+  position: fixed;
+  z-index: 5;
+  left: 16px;
+  top: 10px;
+  background: white;
+  color: var(--red);
+  padding: 10px;
+}
+:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 3px;
+}
+.menu-toggle,
+.toast:empty {
+  display: none;
+}
+.select {
+  position: relative;
+  padding: 0;
+  min-width: 0;
+  flex-shrink: 1;
+  width: 221px;
+}
+.select svg {
+  position: absolute;
+  right: 10px;
+  pointer-events: none;
+}
+.select select {
+  appearance: none;
+  width: 100%;
+  height: 100%;
+  padding: 0 32px 0 12px;
+  cursor: pointer;
+  text-overflow: ellipsis;
+}
+.minorrow .select {
+  width: 114px;
+}
+.employer-find .search {
+  flex: 1;
+  min-width: 170px;
+}
+.candidate > div,
+.entry > div,
+.firm a,
+.firmmark,
+.arow > div,
+.request dd,
+.context > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.candidate small {
+  overflow-wrap: anywhere;
+}
+.file b {
+  font-weight: 400;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.file button + button {
+  margin-left: 24px;
+}
+.file span {
+  flex-shrink: 0;
+}
+.context .more,
+.deskhead .btn,
+.entry-actions,
+.entry > .text-link {
+  flex-shrink: 0;
+}
+.opportunities p,
+#selected-firms,
+.entry p,
+.entry h4,
+.sheet,
+.resume {
+  overflow-wrap: anywhere;
+}
+.text-link {
+  color: var(--red);
+  font-size: 15px;
+}
+.text-link:hover,
+.file button:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.end,
+.entry-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.end {
+  margin-top: 12px;
+}
+.entry {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 17px 0;
+  border-bottom: 1px solid var(--line);
+}
+.entry h4 {
+  font-size: 16px;
+}
+.entry p {
+  font-size: 14px;
+  margin-top: 4px;
+  line-height: 1.7;
+  white-space: pre-line;
+}
+.entry-actions {
+  gap: 12px;
+}
+#record:not(:empty),
+#invitations:not(:empty) {
+  margin-bottom: 22px;
+}
+#explorer {
+  margin-top: 10px;
+}
+#explorer .major {
+  margin-top: 24px;
+}
+#explorer .empty {
+  margin-top: 18px;
+}
+#discover:has(> a:not([hidden])) + #explorer:not([hidden]) {
+  border-top: 1px solid var(--line);
+  margin-top: 24px;
+}
+#saved-demands:empty {
+  display: none;
+}
+#demand[open] summary svg:last-child,
+.expanded .menu-toggle svg:last-child {
+  transform: rotate(180deg);
+}
+.demand-sheet textarea {
+  resize: vertical;
+}
+.demand-sheet label {
+  min-width: 0;
+}
+.demand-sheet input,
+.demand-sheet textarea {
+  width: 100%;
+  min-width: 0;
+}
+#demand {
+  scroll-margin-top: 32px;
+}
+dialog {
+  margin: auto;
+  color: var(--ink);
+  border: none;
+  width: min(540px, calc(100vw - 32px));
+  padding: 28px 32px 32px;
+  max-height: 85vh;
+  max-height: 85dvh;
+  overscroll-behavior: contain;
+  box-shadow: 0 16px 70px #16213338;
+  border-radius: 4px;
+}
+dialog::backdrop {
+  background: #151d2e70;
+}
+.sheet-title {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 14px;
+  margin-bottom: 7px;
+}
+.sheet-title h2 {
+  font-size: 22px;
+}
+.sheet-title h2:before {
+  content: '';
+  vertical-align: -2px;
+  display: inline-block;
+  width: 4px;
+  height: 20px;
+  background: var(--red);
+  margin-right: 12px;
+}
+.close {
+  font: 30px/32px Arial;
+  color: var(--sub);
+  width: 32px;
+}
+.close:hover {
+  background: var(--pale);
+  color: var(--red);
+}
+.sheet > p:not(:empty),
+.sheet > .btn,
+.sheet .end {
+  margin-top: 20px;
+}
+.sheet > .btn,
+.sheet .demand-sheet > .btn {
+  display: flex;
+  margin-left: auto;
+}
+.sheet input[type='file'] {
+  width: 100%;
+  background: var(--pale);
+  padding: 14px;
+  margin-top: 16px;
+}
+.sheet input::file-selector-button {
+  cursor: pointer;
+  padding: 7px 12px;
+  margin-right: 8px;
+  border: 1px solid var(--line);
+  background: white;
+  color: var(--red);
+}
+.checklist label {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  cursor: pointer;
+  padding: 9px 0;
+  font-size: 15px;
+}
+.checklist input {
+  flex-shrink: 0;
+}
+.checklist label:hover {
+  color: var(--red);
+}
+.resume {
+  padding-top: 18px;
+}
+.resume > h3 {
+  font-size: 26px;
+}
+.resume > p {
+  margin: 4px 0 12px;
+}
+.toast {
+  position: fixed;
+  inset: auto 50% 40px auto;
+  translate: 50% 0;
+  width: max-content;
+  max-width: 90vw;
+  z-index: 50;
+  background: var(--navy);
+  color: white;
+  border-radius: 4px;
+  font-size: 15px;
+  padding: 12px 22px;
+  box-shadow: 0 6px 20px #13244526;
+}
+.btn.inactive {
+  border-color: var(--line);
+}
+.btn.inactive:hover {
+  background: var(--pale);
+  color: var(--ink);
+}
+.page-works .three {
+  grid-auto-rows: 1fr;
+}
+@media (max-width: 1160px) {
+  .select {
+    width: 210px;
+  }
+  .minorrow .select {
+    width: 100px;
+  }
+  .employer-find .minorrow {
+    gap: 10px;
+  }
+  .minorrow .select + span {
+    margin-left: 3px;
+  }
+  .firm h4 {
+    font-size: 14px;
+  }
+}
+@media (max-width: 930px) {
+  .desk aside {
+    display: block;
+    overflow: visible;
+  }
+  .menu-toggle {
+    display: flex;
+    gap: 10px;
+    height: 46px;
+    align-items: center;
+    width: 100%;
+    padding: 0 15px;
+    font-weight: 550;
+    color: var(--red);
+  }
+  .menu-toggle svg:last-child {
+    margin-left: auto;
+  }
+  #desk-links {
+    display: none;
+    white-space: normal;
+  }
+  .expanded #desk-links {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-top: 1px solid var(--line);
+    padding: 5px;
+  }
+  .desk aside .current {
+    border-color: transparent;
+  }
+  .desk aside a {
+    gap: 6px;
+    justify-content: center;
+    padding: 0 2px;
+    font-size: 14px;
+  }
+  .desk aside a svg {
+    width: 16px;
+  }
+  .arow {
+    grid-template-columns: 33% 21% 14% 32%;
+  }
+  .deskhead .btn {
+    padding: 0 12px;
+  }
+  .home-news .two {
+    min-height: 140px;
+  }
+}
+@media (max-width: 680px) {
+  .employer-find .search,
+  .employer-find .select,
+  .subrole .select {
+    width: 100%;
+    max-width: 100%;
+    flex: 1;
+    min-width: 0;
+  }
+  .employer-find .search {
+    flex-basis: 100%;
+  }
+  .subrole {
+    white-space: nowrap;
+  }
+  .employer-find .minorrow {
+    grid-template-columns: 64px minmax(0, 1fr);
+  }
+  .minorrow .select + span {
+    margin-left: 0;
+  }
+  .employer-find .row,
+  .employer-find .minorrow {
+    gap: 8px;
+  }
+  .employer-find .row > span {
+    font-size: 14px;
+  }
+  .employer-find .row > .select {
+    margin-left: 0;
+  }
+  .employer-find .row:first-child > span {
+    width: 64px;
+  }
+  .employer-find .search button,
+  .searchbar button {
+    width: 74px;
+    padding: 0 10px;
+  }
+  .lead .mainpic h3 {
+    font-size: clamp(16px, 4.85vw, 22px);
+    letter-spacing: 0;
+  }
+  .lead .newsphoto:not(.mainpic) h3,
+  .newsline a span {
+    text-wrap: pretty;
+  }
+  .lead .newsphoto:not(.mainpic) h3 {
+    letter-spacing: 0;
+  }
+  .newsphoto:after {
+    background: linear-gradient(transparent 22%, rgba(8, 15, 31, 0.1) 42%, rgba(8, 15, 31, 0.9) 100%);
+  }
+  .deskhead .btn,
+  .deskhead button.btn {
+    font-size: 13px;
+    gap: 5px;
+    padding: 0 10px;
+  }
+  .candidate .btn {
+    margin-left: 0;
+    justify-self: start;
+  }
+  .candidate small {
+    display: block;
+    padding: 0;
+  }
+  .arow .ops {
+    justify-content: flex-start;
+  }
+  .applicant1 .ops {
+    padding: 0;
+  }
+  .opening p {
+    font-size: 12px;
+  }
+  .opening > div {
+    overflow-wrap: anywhere;
+    min-width: 0;
+  }
+  .file {
+    padding: 11px;
+  }
+  .file b {
+    flex: 1;
+  }
+  .file span {
+    width: 100%;
+    padding: 4px 0 0 28px;
+  }
+  .file button {
+    line-height: 30px;
+  }
+  .context {
+    gap: 8px;
+  }
+  .actions {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .course dl > div {
+    align-items: baseline;
+  }
+  .subrole,
+  .choices {
+    gap: 10px;
+    flex-wrap: nowrap;
+  }
+  .entry {
+    flex-wrap: wrap;
+    gap: 9px;
+  }
+  .entry h4 {
+    font-size: 15px;
+  }
+  .entry p {
+    font-size: 13px;
+  }
+  .entry-actions {
+    gap: 15px;
+  }
+  .entry-actions button,
+  .entry-actions a,
+  .entry > .text-link {
+    font-size: 14px;
+  }
+  dialog {
+    padding: 18px 18px 23px;
+  }
+  .sheet-title h2 {
+    font-size: 20px;
+  }
+  .expanded #desk-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .account a {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .account {
+    gap: 8px;
+  }
+  .page-works .three {
+    grid-auto-rows: auto;
+  }
+  .home-news .two {
+    min-height: 115px;
+  }
+  .deskhead .firmmark {
+    width: 74px;
+  }
+  .servicepage .head {
+    align-items: flex-start;
+  }
+}
+@media (max-width: 375px) {
+  .wrap {
+    width: calc(100% - 24px);
+  }
+  .account a {
+    font-size: 11px;
+  }
+  .account a:first-child img {
+    display: none;
+  }
+  .site-name {
+    font-size: 18px;
+  }
+  .mark {
+    font-size: 27px;
+  }
+  .account {
+    letter-spacing: 0;
+  }
+  .lead .mainpic h3 {
+    font-size: clamp(15px, 4.85vw, 17px);
+  }
+  .search input {
+    font-size: 14px;
+  }
+  .bar nav a {
+    font-size: 11.5px;
+  }
+  .sub {
+    font-size: 14px;
+  }
+  .studenttabs .sub {
+    gap: 4px;
+  }
+  .deskhead h1 {
+    font-size: 19px;
+  }
+  .heading .btn,
+  .bodypanel .btn {
+    padding: 0 10px;
+  }
+  .course > div {
+    padding: 14px;
+  }
+  .course h2 {
+    font-size: 22px;
+  }
+  .course .actions .btn {
+    padding: 0 10px;
+  }
+  .actions {
+    gap: 10px;
+  }
+  .servicepage .tools .more {
+    margin-left: 0;
+  }
+  .metrics div {
+    font-size: 13px;
+    gap: 5px;
+  }
+  .metrics b {
+    font-size: 20px;
+  }
+  .search button,
+  .employer-find button,
+  .searchbar button {
+    width: auto;
+    padding: 0 15px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

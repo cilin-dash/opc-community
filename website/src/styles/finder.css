@@ -1,0 +1,266 @@
+.finder {
+  display: block;
+  padding: 20px 22px;
+  background: #f6f7fa;
+}
+.finder [hidden] {
+  display: none !important;
+}
+.finder .search {
+  width: 100%;
+  min-width: 0;
+  height: 46px;
+  background: white;
+}
+.finder .search button {
+  width: 98px;
+  font-size: 15px;
+}
+.finder .search:focus-within {
+  box-shadow: 0 0 0 2px #be112810;
+}
+.finder .finder-prompts,
+.finder-terms,
+.finder-actions,
+.finder-controls,
+.finder-controls label,
+.finder-answer,
+.finder-reason {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.finder .finder-prompts,
+.finder-terms {
+  margin-top: 12px;
+  flex-wrap: wrap;
+  gap: 6px 0;
+  font-size: 14px;
+  color: var(--sub);
+}
+.finder-prompts > span {
+  color: var(--quiet);
+  padding-right: 16px;
+}
+.finder .finder-example {
+  width: auto;
+  line-height: 1.5;
+  font-weight: 400;
+  text-align: left;
+  padding: 0 14px;
+  color: #384458;
+}
+.finder .finder-example:first-of-type {
+  padding-left: 0;
+}
+.finder .finder-example + button {
+  border-left: 1px solid #d6dce6;
+}
+.finder .finder-example:hover {
+  color: var(--red);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.finder .finder-controls {
+  margin-top: 16px;
+  border-top: 1px solid #e0e5ec;
+  padding-top: 16px;
+  font-size: 14px;
+  justify-content: space-between;
+  gap: 12px;
+}
+.employer-find .finder-controls {
+  display: grid;
+  grid-template-columns: minmax(210px, 1.55fr) minmax(150px, 1fr) minmax(150px, 1fr) minmax(160px, 1.1fr);
+  gap: 18px;
+}
+.finder-controls label {
+  flex: 1 1 auto;
+  min-width: 0;
+  gap: 8px;
+}
+.finder-controls label:first-child {
+  flex-grow: 2;
+}
+.finder-controls .select {
+  height: 36px;
+  width: 100%;
+  min-width: 85px;
+}
+.finder-controls label:first-child .select {
+  min-width: 142px;
+}
+.finder-controls .select select {
+  font-size: 14px;
+  padding-left: 10px;
+  padding-right: 25px;
+}
+.finder #conditions select {
+  height: 36px;
+}
+.finder .finder-answer {
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 13px;
+  flex-wrap: wrap;
+}
+.finder-answer strong {
+  font-size: 17px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.finder-actions {
+  gap: 16px;
+}
+.finder .finder-actions button {
+  font-size: 14px;
+  width: auto;
+}
+.finder .finder-terms {
+  gap: 8px;
+}
+.finder .finder-term {
+  font-size: 14px;
+  width: auto;
+  display: inline-flex;
+  align-items: center;
+  overflow-wrap: anywhere;
+  text-align: left;
+  gap: 10px;
+  padding: 3px 10px;
+  background: white;
+  color: var(--ink);
+  border: 1px solid #d6dce6;
+  border-radius: 3px;
+  max-width: 100%;
+}
+.finder-term span {
+  color: var(--quiet);
+  line-height: 1;
+  font-size: 17px;
+}
+.finder-term:hover,
+.finder-term:hover span {
+  border-color: var(--red);
+  color: var(--red);
+}
+.finder-summary,
+.finder-error {
+  margin: 12px 0 0;
+  color: var(--sub);
+  font-size: 14px;
+}
+.finder-error {
+  color: var(--red2);
+}
+.finder-error:empty {
+  display: none;
+}
+.finder-reason {
+  margin-top: 9px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--sub);
+  align-items: baseline;
+  overflow-wrap: anywhere;
+}
+.finder-reason span:first-child {
+  color: var(--red2);
+  flex-shrink: 0;
+  font-weight: 550;
+}
+@media (max-width: 1230px) {
+  .employer-find .finder-controls {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .finder-controls label:first-child .select {
+    min-width: 0;
+  }
+}
+@media (max-width: 760px) {
+  .finder {
+    padding: 15px;
+  }
+  .finder .search button {
+    width: 68px;
+    padding: 0 12px;
+  }
+  .finder .search {
+    padding-left: 10px;
+    gap: 6px;
+    height: 43px;
+  }
+  .finder .search input {
+    font-size: 14px;
+  }
+  .finder .finder-prompts {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    margin-top: 9px;
+  }
+  .finder-prompts > span {
+    display: none;
+  }
+  .finder .finder-example,
+  .finder .finder-example + button {
+    font-size: 13px;
+    padding: 5px 0;
+    line-height: 20px;
+    border-left: none;
+  }
+  .finder .finder-example::before {
+    content: '›';
+    margin-right: 8px;
+    color: var(--red);
+    font-size: 16px;
+  }
+  .finder .finder-controls {
+    padding-top: 12px;
+    margin-top: 10px;
+  }
+  .finder-actions {
+    flex-shrink: 0;
+  }
+  .finder-answer strong {
+    font-size: 16px;
+  }
+  .finder .finder-terms {
+    gap: 6px;
+  }
+  .finder-reason {
+    gap: 6px;
+  }
+}
+@media (max-width: 570px) {
+  .finder {
+    padding: 12px;
+  }
+  .employer-find .finder-controls {
+    gap: 9px 12px;
+  }
+  .finder-controls label {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+  .finder-controls span {
+    font-size: 13px;
+  }
+  .finder .finder-controls .select {
+    min-width: 0;
+    height: 35px;
+  }
+  .finder-controls .select select {
+    padding-left: 7px;
+    font-size: 13px;
+  }
+  .finder .finder-term {
+    padding: 4px 8px;
+    font-size: 13px;
+  }
+  .finder .finder-actions button {
+    font-size: 13px;
+  }
+}

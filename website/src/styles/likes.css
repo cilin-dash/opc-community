@@ -1,0 +1,415 @@
+.work-entry {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  box-shadow: 0 0 0 1px #e2e6eb;
+  background: white;
+  transition: box-shadow 0.16s;
+}
+.work-entry[hidden] {
+  display: none;
+}
+.work-entry:hover {
+  box-shadow: 0 5px 20px #1c264119;
+}
+.work-entry .workcard {
+  flex: 1;
+  box-shadow: none;
+}
+.work-entry .cardbody {
+  padding-bottom: 10px;
+}
+.own-block {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.own-block .own-tile {
+  display: block;
+}
+.work-total {
+  align-self: flex-start;
+  font-size: 13px;
+  line-height: 1;
+  color: var(--sub);
+  min-height: 31px;
+  padding: 3px 0;
+  display: flex;
+  align-items: center;
+  margin-top: auto;
+}
+.work-total[aria-pressed='true'],
+.work-total:hover,
+.likes-details:hover {
+  color: var(--red);
+}
+.like-panel,
+.like-line,
+.praise-faces,
+.like-counts,
+.like-counts > span,
+.applause,
+.give-like,
+.like-icon,
+.choose-like,
+.inspect-likes,
+.reaction-dialog li,
+.like-roles {
+  display: flex;
+  align-items: center;
+}
+.like-line {
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.like-panel {
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+  color: var(--sub);
+}
+.like-icon {
+  justify-content: center;
+  flex-shrink: 0;
+}
+.like-panel.received {
+  background: #f7f8fa;
+  padding: 15px 20px;
+  margin-top: 12px;
+  border-left: 3px solid var(--red);
+}
+.project-likes {
+  padding-top: 18px;
+  margin-top: 22px;
+  border-top: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+.like-panel.compact {
+  padding: 2px 21px 16px;
+  gap: 8px;
+  container-type: inline-size;
+}
+.like-counts {
+  gap: 16px;
+  font-variant-numeric: tabular-nums;
+}
+.like-counts > span {
+  gap: 5px;
+  white-space: nowrap;
+}
+.like-panel .firm-count {
+  color: var(--red2);
+}
+.praise-faces {
+  padding-left: 0;
+}
+.praise-faces .av {
+  border: 2px solid white;
+  width: 32px;
+  height: 32px;
+}
+.praise-faces .av + .av {
+  margin-left: -8px;
+}
+.brand-like {
+  display: block;
+  object-fit: contain;
+  max-width: 90px;
+  height: 29px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 4px 7px;
+  margin-left: 10px;
+  font-size: 13px;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.likes-details {
+  color: inherit;
+  text-align: left;
+  min-width: 0;
+}
+.like-caption {
+  display: block;
+  margin-top: 6px;
+  font-weight: 550;
+  color: var(--ink);
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+.likes-details:hover .like-caption {
+  color: var(--red2);
+}
+.like-panel .inspect-likes {
+  font-size: 14px;
+  flex-shrink: 0;
+}
+.applause {
+  color: var(--red);
+  border: 1px solid #e2aeb5;
+  border-radius: 3px;
+  flex-shrink: 0;
+  height: 36px;
+  font-size: 14px;
+}
+.give-like,
+.choose-like {
+  height: 100%;
+  justify-content: center;
+}
+.give-like {
+  padding: 0 10px;
+  gap: 6px;
+  white-space: nowrap;
+}
+.give-like[aria-pressed='true'],
+.give-like:hover,
+.choose-like:hover {
+  background: #fff2f3;
+}
+.give-like[aria-pressed='true'] svg {
+  fill: currentColor;
+}
+.choose-like {
+  position: relative;
+  min-width: 30px;
+}
+.choose-like:before {
+  position: absolute;
+  left: 0;
+  content: '';
+  height: 16px;
+  border-left: 1px solid #e5c6ca;
+}
+.compact .av {
+  width: 26px;
+  height: 26px;
+}
+.compact .applause {
+  height: 33px;
+}
+.compact .give-like {
+  padding: 0 8px;
+}
+.compact .like-counts,
+.compact .like-line,
+.work-total .like-counts {
+  gap: 9px;
+}
+.compact .like-counts {
+  font-size: 13px;
+}
+.work-total .like-counts svg {
+  width: 15px;
+  height: 15px;
+}
+.compact .like-counts .like-icon,
+.compact .brand-like {
+  display: none;
+}
+.compact .like-counts > span {
+  display: inline;
+}
+@container (min-width:330px) {
+  .compact .brand-like {
+    display: block;
+    max-width: 59px;
+    height: 23px;
+    margin-left: 6px;
+    padding: 2px 4px;
+    font-size: 11px;
+  }
+}
+@container (max-width:258px) {
+  .compact .praise-faces {
+    display: none;
+  }
+}
+@container (max-width:202px) {
+  .compact .give-like .like-icon {
+    display: none;
+  }
+}
+.like-alert:not(:empty) {
+  position: fixed;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #242d40;
+  color: white;
+  z-index: 80;
+  box-shadow: 0 3px 14px #1122;
+  padding: 11px 19px;
+  min-width: min(260px, 90vw);
+  font-size: 14px;
+  text-align: center;
+  pointer-events: none;
+}
+.reaction-dialog {
+  width: min(470px, calc(100vw - 30px));
+}
+.reaction-dialog .sheet-title h2 {
+  font-size: 20px;
+}
+.reaction-dialog .close {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.reaction-dialog .close svg {
+  width: 22px;
+  height: 22px;
+}
+.pick-like select {
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 9px 10px;
+  width: 100%;
+  font-size: 15px;
+  margin: 18px 0;
+}
+.pick-like .btn {
+  width: 100%;
+}
+.like-error {
+  color: var(--red);
+  font-size: 14px;
+}
+.like-roles {
+  gap: 24px;
+  margin-top: 16px;
+}
+.like-roles button {
+  padding: 5px 13px;
+  border-bottom: 2px solid transparent;
+}
+.like-roles button[aria-pressed='true'] {
+  color: var(--red);
+  border-color: var(--red);
+}
+.like-roster ul {
+  display: grid;
+  margin: 12px 0 0;
+  padding: 0;
+  gap: 13px 8px;
+}
+.like-roster .people-likes {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.like-roster h3 {
+  font-size: 15px;
+  margin-top: 20px;
+  color: var(--sub);
+}
+.like-roster li {
+  font-size: 14px;
+  gap: 9px;
+  overflow-wrap: anywhere;
+}
+.like-roster .company-likes {
+  padding-bottom: 17px;
+  border-bottom: 1px solid var(--line);
+}
+.like-roster .brand-like {
+  margin-left: 0;
+}
+.like-roster .av {
+  width: 33px;
+  height: 33px;
+}
+@media (max-width: 1100px) {
+  .like-panel.compact {
+    padding: 2px 14px 14px;
+  }
+}
+@media (max-width: 680px) {
+  .like-line {
+    gap: 6px 9px;
+  }
+  .like-counts {
+    gap: 10px;
+    font-size: 13px;
+  }
+  .like-panel.received {
+    position: relative;
+    display: block;
+    padding: 13px 12px 12px;
+  }
+  .received .inspect-likes {
+    display: none;
+  }
+  .received .like-caption::after {
+    content: '›';
+    font-size: 16px;
+    margin-left: 4px;
+    color: var(--red);
+  }
+  .received .like-caption {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  .like-panel:not(.compact) .praise-faces .av:nth-child(n + 4) {
+    display: none;
+  }
+  .praise-faces .av {
+    width: 26px;
+    height: 26px;
+  }
+  .brand-like {
+    margin-left: 6px;
+    max-width: 75px;
+    height: 25px;
+  }
+  .project-likes {
+    gap: 12px;
+    padding-top: 14px;
+    margin-top: 16px;
+  }
+  .like-roster .people-likes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .like-alert:not(:empty) {
+    width: max-content;
+    max-width: 90vw;
+  }
+  .work-total .like-counts {
+    gap: 6px;
+  }
+  .work-total .like-counts > span {
+    gap: 3px;
+  }
+  .work-total .like-counts svg {
+    width: 14px;
+  }
+  .like-panel.compact .applause {
+    height: 37px;
+  }
+}
+@media (max-width: 400px) {
+  .received .like-line .like-icon {
+    display: none;
+  }
+  .received .like-line .praise-faces .av:nth-child(n + 3) {
+    display: none;
+  }
+  .received .brand-like {
+    max-width: 64px;
+  }
+  .like-roster .people-likes {
+    gap: 10px 4px;
+  }
+  .like-roster .people-likes li {
+    gap: 6px;
+  }
+  .reaction-dialog .sheet-title h2 {
+    font-size: 17px;
+  }
+}
+
+.candidate-portfolio {
+  font-weight: 400;
+  font-size: 13px;
+  margin-left: 12px;
+  white-space: nowrap;
+}

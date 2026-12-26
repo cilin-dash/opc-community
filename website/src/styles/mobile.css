@@ -1,0 +1,825 @@
+.requests-end {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+.requests-end .more {
+  font-size: 15px;
+}
+.deskhead .firmmark {
+  height: 40px;
+  border: 0;
+  padding: 0;
+}
+.choices button.selected:after {
+  content: '';
+  border-bottom: 3px solid var(--red);
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+@media (max-width: 1090px) {
+  .intro h1 {
+    font-size: 28px;
+  }
+  .intro p {
+    font-size: 16px;
+  }
+  .intro img {
+    height: 345px;
+  }
+  .heading .search {
+    width: 310px;
+  }
+  .course {
+    grid-template-columns: 46% 54%;
+  }
+  .course > div {
+    padding: 25px;
+  }
+  .course dl {
+    font-size: 15px;
+  }
+  .profiles {
+    grid-template-columns: 1fr;
+  }
+  .profiles a {
+    grid-template-columns: 290px 1fr;
+  }
+  .desk {
+    grid-template-columns: 166px minmax(0, 1fr);
+    gap: 16px;
+  }
+  .deskname {
+    font-size: 20px;
+    padding: 18px 20px;
+  }
+  .desk aside a {
+    font-size: 15px;
+    padding: 0 16px;
+    gap: 10px;
+  }
+  .bodypanel {
+    padding: 26px;
+  }
+  .deskbottom {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .opportunities {
+    padding: 20px 0 0;
+    border: 0;
+    border-top: 1px solid var(--line);
+  }
+  .firm h4 {
+    font-size: 16px;
+  }
+  .employer-find .row {
+    flex-wrap: wrap;
+  }
+  .employer-find .search {
+    max-width: none;
+  }
+  .candidate {
+    gap: 13px;
+  }
+  .candidate .btn {
+    min-width: 107px;
+    padding: 0 8px;
+  }
+  .minorrow .select {
+    min-width: 88px;
+  }
+  .minorrow .select + span {
+    margin-left: 0;
+  }
+  .arow {
+    padding: 0;
+    grid-template-columns: 35% 22% 15% 28%;
+  }
+  .arow .ops {
+    gap: 8px;
+  }
+  .ar .small {
+    min-width: 80px;
+    padding: 0 8px;
+  }
+  .arow > div {
+    gap: 8px;
+  }
+  .label {
+    font-size: 14px;
+  }
+  .cardbody {
+    padding: 14px;
+  }
+  .cardbody h3 {
+    font-size: 18px;
+  }
+  .jrow {
+    font-size: 14px;
+    padding: 12px;
+  }
+  .jrow strong {
+    font-size: 15px;
+  }
+  .jrow time {
+    font-size: 14px;
+  }
+  .services {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 930px) {
+  .wrap {
+    width: calc(100% - 40px);
+  }
+  .bar {
+    height: auto;
+    flex-direction: column;
+    padding: 22px 0 0;
+    gap: 13px;
+  }
+  nav {
+    height: 55px;
+    justify-content: space-between;
+    width: 100%;
+    gap: 8px;
+  }
+  nav a {
+    font-size: 17px;
+  }
+  .head h2,
+  .heading h1,
+  .jobtitle h1 {
+    font-size: 25px;
+  }
+  .lead {
+    grid-template-rows: 323px;
+  }
+  .mainpic h3 {
+    font-size: 26px;
+  }
+  .newsphoto h3 {
+    font-size: 17px;
+  }
+  .mainpic h3 {
+    font-size: 23px;
+  }
+  .newsphoto > div {
+    bottom: 12px;
+    left: 13px;
+  }
+  .home-news,
+  .intro,
+  .course,
+  .desk,
+  .three,
+  .resources {
+    grid-template-columns: 1fr 1fr;
+  }
+  .intro {
+    gap: 17px;
+  }
+  .intro h1 {
+    font-size: 23px;
+  }
+  .intro p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+  .services a {
+    padding: 14px 0 !important;
+    border-top: none !important;
+  }
+  .home-news,
+  .course,
+  .desk,
+  .resources,
+  .reading {
+    grid-template-columns: 1fr;
+  }
+  .course > img {
+    height: 330px;
+  }
+  .desk {
+    gap: 13px;
+  }
+  .desk aside {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    overflow: auto;
+    padding: 0;
+  }
+  .deskname {
+    display: none;
+  }
+  .desk aside a {
+    height: 46px;
+    padding: 0 14px;
+  }
+  .desk aside .current {
+    border: 0;
+    border-bottom: 2px solid var(--red);
+  }
+  footer .row {
+    flex-direction: column;
+    height: auto;
+    gap: 23px;
+    padding: 24px 0;
+  }
+  footer .row > div {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 9px 20px;
+  }
+  .logo-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+  .unis {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+  }
+  .unis .lg {
+    padding: 12px 20px;
+  }
+  .reading {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  .reading .more {
+    margin-left: 0;
+  }
+  .reading img {
+    width: 100%;
+    height: 185px;
+  }
+  .practice-links {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .metrics b {
+    font-size: 24px;
+  }
+  .metrics div {
+    font-size: 14px;
+  }
+  .jrow {
+    grid-template-columns: 32% 34% 19% 15%;
+  }
+  .jrow time,
+  .jrow em,
+  .lineheading span:nth-child(5) {
+    display: none;
+  }
+}
+@media (max-width: 680px) {
+  body {
+    font-size: 15px;
+  }
+  .wrap {
+    width: calc(100% - 32px);
+  }
+  .thin {
+    height: 33px;
+    font-size: 12px;
+  }
+  .thin .row > span {
+    display: none;
+  }
+  .thin .row {
+    justify-content: flex-end;
+  }
+  .account {
+    gap: 10px;
+  }
+  .account a {
+    font-size: 11px;
+    white-space: nowrap;
+    gap: 4px;
+  }
+  .account img {
+    width: 18px;
+    height: 18px;
+  }
+  .bar {
+    gap: 10px;
+  }
+  .branding {
+    gap: 10px;
+  }
+  .site-name {
+    font-size: 20px;
+    padding-left: 12px;
+    letter-spacing: 0;
+  }
+  .mark {
+    font-size: 31px;
+  }
+  nav {
+    height: 44px;
+    gap: 5px;
+  }
+  nav a {
+    font-size: clamp(12px, 3.48vw, 16px);
+  }
+  .page-title,
+  .heading h1 {
+    font-size: 23px;
+  }
+  .head h2 {
+    font-size: 22px !important;
+  }
+  .sub {
+    gap: 23px;
+    justify-content: space-between;
+    font-size: 15px;
+    height: 47px;
+    margin-bottom: 17px;
+  }
+  .page-works .sub,
+  .page-people .sub,
+  .page-contest .sub,
+  .page-practice .sub {
+    gap: 3px;
+  }
+  .heading,
+  .head,
+  .jobtitle {
+    flex-wrap: wrap;
+    gap: 14px;
+    margin: 23px 0 16px;
+  }
+  .heading .btn {
+    height: 36px;
+    min-height: 36px;
+  }
+  .heading .search,
+  .search,
+  .tools .search,
+  .servicepage .head .search {
+    width: 100%;
+    min-width: 0;
+  }
+  .heading .search {
+    order: 4;
+  }
+  .btn {
+    font-size: 14px;
+    min-height: 39px;
+    padding: 0 12px;
+  }
+  .more {
+    font-size: 14px;
+  }
+  .lead {
+    padding-top: 13px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .lead > div {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+    gap: 6px;
+  }
+  .lead .newsphoto:not(.mainpic) {
+    height: 118px;
+  }
+  .lead .mainpic {
+    height: 230px;
+  }
+  .lead .newsphoto > div {
+    bottom: 10px;
+    left: 10px;
+    right: 6px;
+  }
+  .mainpic > div {
+    bottom: 17px !important;
+    left: 16px !important;
+  }
+  .lead .mainpic h3 {
+    font-size: 20px;
+  }
+  .lead .newsphoto:not(.mainpic) h3 {
+    font-size: 13px;
+  }
+  .lead .newsphoto span {
+    font-size: 11px;
+    margin-bottom: 2px;
+  }
+  .lead .mainpic span {
+    font-size: 12px;
+    margin-bottom: 7px;
+  }
+  .shortcuts {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px 0;
+    padding: 22px 0;
+  }
+  .shortcuts a {
+    font-size: 14px;
+    gap: 6px;
+  }
+  .shortcuts svg {
+    width: 28px;
+    height: 28px;
+  }
+  .shortcuts a:nth-child(4):before {
+    display: none;
+  }
+  .pad,
+  .wall {
+    padding: 9px 0 28px;
+  }
+  .padB {
+    padding-bottom: 27px;
+  }
+  .three,
+  .two,
+  .cases article,
+  .intro,
+  .profiles a {
+    grid-template-columns: 1fr;
+    gap: 19px;
+  }
+  .home-news {
+    gap: 4px;
+  }
+  .home-news .two {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    height: 115px;
+  }
+  .newsline a {
+    font-size: 14px;
+    gap: 10px;
+    min-height: 56px;
+    height: auto;
+    padding: 10px 0;
+  }
+  .newsline a time {
+    font-size: 15px;
+  }
+  .cardbody h3 {
+    font-size: 19px;
+  }
+  .cardbody {
+    padding: 17px 18px;
+  }
+  .intro {
+    display: grid;
+    padding: 25px 0 32px;
+  }
+  .intro img {
+    height: auto;
+    order: -1;
+  }
+  .services {
+    gap: 2px;
+  }
+  .services p {
+    font-size: 14px;
+  }
+  .lg,
+  .unis .lg {
+    height: 59px;
+    padding: 10px;
+  }
+  .uni3 img + img {
+    width: 61%;
+  }
+  .unis .lg img {
+    max-height: 24px;
+  }
+  .unis .lg:after {
+    display: none;
+  }
+  .wall h3 {
+    margin-top: 18px;
+    font-size: 16px;
+  }
+  .course {
+    margin-top: 0;
+  }
+  .course > img {
+    height: 236px;
+  }
+  .course > div {
+    padding: 18px;
+  }
+  .course h2 {
+    font-size: 24px;
+  }
+  .course p {
+    font-size: 16px;
+  }
+  .course dl {
+    font-size: 14px;
+  }
+  .course dt {
+    margin: 0 9px;
+  }
+  .actions {
+    gap: 19px;
+  }
+  .course .btn {
+    font-size: 14px;
+    padding: 0 13px;
+    min-height: 41px;
+  }
+  .upcoming .wrap {
+    padding: 34px 0;
+  }
+  .upcoming h3 {
+    font-size: 17px;
+  }
+  .profiles a {
+    gap: 0;
+  }
+  .profiles .shot {
+    height: 300px;
+  }
+  .portraitcopy {
+    padding: 20px;
+  }
+  .portraitcopy small {
+    min-height: 0;
+  }
+  .reading {
+    padding: 17px;
+  }
+  .reading p {
+    font-size: 14px;
+  }
+  .cases .shot {
+    height: 217px;
+  }
+  .cases h2 {
+    font-size: 22px;
+  }
+  .cases p {
+    font-size: 15px;
+  }
+  .jobtitle {
+    height: auto;
+  }
+  .jobtitle h1 {
+    width: 100%;
+  }
+  .jobtabs {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 30px;
+    margin-bottom: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .feature {
+    height: 218px;
+  }
+  .feature > div {
+    margin: 0 16px;
+  }
+  .feature h2 {
+    font-size: 22px;
+    letter-spacing: 0;
+  }
+  .feature img {
+    width: 100%;
+  }
+  .feature:after {
+    background: linear-gradient(90deg, #16273edd, #16273e44);
+  }
+  .metrics {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 17px;
+    margin-bottom: 22px;
+  }
+  .metrics div:nth-child(3) {
+    border-left: 0;
+  }
+  .jrow {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: auto auto;
+    gap: 4px 3px;
+    padding: 14px 0;
+    font-size: 13px;
+  }
+  .jrow > * {
+    padding: 0;
+  }
+  .jrow strong {
+    font-size: 15px;
+  }
+  .jrow > span:nth-child(2) {
+    grid-row: 2;
+  }
+  .jrow > span:nth-child(3) {
+    grid-row: 2;
+    grid-column: 2;
+    text-align: right;
+  }
+  .jrow > span:nth-child(4) {
+    text-align: right;
+    color: var(--red);
+  }
+  .lineheading {
+    padding: 10px;
+    display: flex;
+    min-height: auto;
+    justify-content: space-between;
+  }
+  .lineheading span:nth-child(2),
+  .lineheading span:nth-child(3) {
+    display: none;
+  }
+  .resources a {
+    padding: 15px;
+    gap: 11px;
+  }
+  .tools {
+    flex-wrap: wrap;
+    gap: 13px;
+  }
+  .tools .more {
+    font-size: 13px;
+  }
+  .employment {
+    margin-bottom: 24px;
+  }
+  .workspace {
+    padding: 16px 0 31px;
+  }
+  .desk aside a {
+    font-size: 14px;
+    padding: 0 9px;
+    gap: 5px;
+  }
+  .bodypanel {
+    padding: 18px 14px;
+    min-height: 0;
+  }
+  .deskhead h1 {
+    font-size: 21px;
+  }
+  .deskhead .btn {
+    font-size: 14px;
+    min-height: 35px;
+  }
+  .deskhead .fine {
+    font-size: 12px;
+  }
+  .studenttabs > a {
+    display: none;
+  }
+  .deskbottom {
+    gap: 16px;
+  }
+  .firm {
+    gap: 9px;
+  }
+  .firmmark {
+    width: 54px;
+    height: 35px;
+    flex-shrink: 0;
+  }
+  .firm h4 {
+    font-size: 13px;
+  }
+  .firm button {
+    font-size: 12px;
+    min-width: 40px;
+  }
+  .firm p,
+  .context,
+  .context .more {
+    font-size: 12px;
+  }
+  .studenttabs .sub,
+  .choices {
+    font-size: 15px;
+    gap: 14px;
+    margin-top: 7px;
+    margin-bottom: 10px;
+    height: 42px;
+  }
+  .radiogroup,
+  .access .radiogroup {
+    gap: 13px;
+    flex-wrap: wrap;
+    font-size: 14px;
+  }
+  .radiogroup label {
+    gap: 5px;
+  }
+  .preferences .three {
+    gap: 9px;
+  }
+  .file,
+  .linkwork,
+  .request > div {
+    flex-wrap: wrap;
+    font-size: 13px;
+    gap: 5px;
+  }
+  .file {
+    padding: 11px 7px;
+  }
+  .request dt {
+    min-width: 72px;
+  }
+  .preferences h3,
+  .access h3 {
+    font-size: 16px;
+  }
+  .preferences .more {
+    font-size: 13px;
+  }
+  .employer-find {
+    padding: 10px;
+  }
+  .employer-find .row {
+    gap: 8px;
+  }
+  .select {
+    font-size: 14px;
+    min-width: 153px;
+  }
+  .minorrow .select {
+    min-width: 74px;
+  }
+  .employer-find .minorrow {
+    display: grid;
+    grid-template-columns: auto 1fr;
+  }
+  .candidate {
+    align-items: start;
+    gap: 12px;
+    display: grid;
+    grid-template-columns: 45px 1fr;
+  }
+  .candidate .av,
+  .ar .av {
+    width: 42px;
+    height: 42px;
+  }
+  .candidate .btn {
+    grid-column: 2;
+  }
+  .candidate p,
+  .candidate small,
+  .ar p,
+  .arow .ops {
+    font-size: 13px;
+  }
+  .request dt {
+    padding-left: 0;
+  }
+  .opening {
+    padding: 13px;
+    flex-wrap: wrap;
+    gap: 13px;
+  }
+  .opening h3 {
+    font-size: 17px;
+  }
+  .opening p {
+    font-size: 13px;
+  }
+  .opening .firmmark {
+    width: 83px;
+    height: 46px;
+    padding: 6px;
+  }
+  .opening .more {
+    margin: 0;
+  }
+  .savebar .btn {
+    min-width: 93px;
+  }
+  .arow {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 15px 0;
+    font-size: 14px;
+  }
+  .titles {
+    display: none;
+  }
+  .arow .ops {
+    width: 100%;
+    justify-content: flex-end;
+  }
+  .ar .small {
+    font-size: 13px;
+  }
+  .arow > div:first-child {
+    width: 100%;
+  }
+}
